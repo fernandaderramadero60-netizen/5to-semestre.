@@ -1,0 +1,115 @@
+body{
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 20px;
+    padding: 10px;
+
+}
+h1{
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #c0392b;
+    text-align: center;
+
+}
+h2{
+    font-family: Verdana, sans-serif;
+    font-size: 24px;
+    color: #2980b9;
+
+}
+p{
+    font-family: Helvetica, sans-serif;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.5;
+    text-align: justify;
+
+}
+img{
+    width: 400px;
+    height: auto;
+    border: 2px solid #3498db;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+
+}
+table{
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    color: #333;
+
+}
+th{
+    background-color: #0000ff;
+    color: #ffffff;
+    font-size: 16px;
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #0000ff;
+
+}
+td{
+    background-color: #ffffff;
+    color: #dd6e62;
+    padding: 8px;
+    text-align: left;
+    border: 1px solid #0000ff;
+
+}
+tbody tr:nth-child(even){
+    background-color: #ecf0f1;
+}
+.seguridad{
+    font-family: fantasy ;
+    font-size: 18px;
+    color: rgb(1, 85, 1);
+    text-align: center;
+
+}
+ul{
+    font-style: italic;
+    font-size: 14px;
+    color: #2929a0;
+    list-style-type: disc;
+    margin-top: 20px auto;
+    width: 80%;
+
+}
+a{
+    text-decoration: underline;
+    font-size: 16px;
+    color: #0000ff;
+}
+.img-extra{
+    width: 300px;
+    height: auto;
+    border:2 px solid rgb(113, 197, 28);
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+}
+.form-suscripcion{
+    font-family: sans-serif;
+    font-size: 14px;
+    color: #494a4e;
+    border: #3498db;
+
+}
+.footer{
+    background-color: #34495e;
+    color: #ecf0f1;
+    font-style: italic;
+    font-size: 12px;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+.Articulo{
+    color: #ffffff;
+}
+

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operaciones Basicas</title>
+</head>
+<body>
+    <!--
+    Codigo 3   Segundo Parcial
+    Objetivo: Dominar DOM
+    Fecha: 9 Octubre 2025
+    Autor Oyuky Barron
+    -->
+    <form action="#">
+        <label for="numero1">numero</label>
+        <input type="text" id="numero1">
+        <br><br>
+        <label for="numero2">numero</label>
+        <input type="text" id="numero2">
+        <br><br>
+        <label for="resultado">resultado</label>
+        <input type="text" id="resultado" readonly >
+        <br><br>
+        <label for="operacion">operacion</label>
+        <select name="operacion" id="operacion">
+             <option value="1">suma</option>
+             <option value="2">resta</option>
+             <option value="3">multiplicacion</option>
+             <option value="4">division</option>
+        </select>
+        <br><br>
+        <input type="button" value="Calcular" onclick="operaciones();">
+        <br><br>
+        <input type="button" value="Limpiar" onclick="Limpiar();">
+    </form>
+    <script src="Js.Js/OperacionesBasicas.js"></script>
+    <a href="../../../index.html"><img src="../../../img/link.png" alt="link" width="30px"></a>
+</body>
+</html>

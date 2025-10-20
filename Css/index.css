@@ -1,0 +1,20 @@
+body{
+    background-image: url("R.jpg");
+    font-family: cursive;
+    color: #201d17;
+    margin: 30px;
+    
+}
+thead{
+    background-color: rgb(255, 142, 202);
+    color: rgb(84, 172, 84);
+}
+table{
+    border-right-color: deeppink;
+}
+.o{
+    background-color:rgb(255, 142, 202);
+    font-family: cursive;
+    text-align: center;
+    color:rgb(44, 124, 44);
+}
